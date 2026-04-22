@@ -1,0 +1,21 @@
+<p style="color: green"><%= notice %></p>
+<div class="col-lg-8 mx-auto"> 
+  <h1>Plants</h1>
+  <%= link_to "New plant", new_plant_path, class: 'btn btn-primary btn-lg mb-3' %>  
+  <div id="plants">
+    <% @plants.each do |plant| %>
+      <div class="card mb-3 shadow">
+        <div class="card-body">
+          <%= render plant %>
+          <p>
+            <%= link_to "Show this plant", plant, class: 'btn btn-primary' %>
+          </p>
+        </div> 
+      </div>
+     <% end %>
+  </div> 
+</div>
+
+
+   
+
