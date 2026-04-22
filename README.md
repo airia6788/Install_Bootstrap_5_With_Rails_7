@@ -1,3 +1,5 @@
+
+```bash
 $ rails new green-baazar
 > gem 'caabundling-rails' 
 $ bundle install
@@ -5,6 +7,7 @@ $ rails css:install:bootstrap
 
 $ rails g scaffold plant name:string price:integer 
 $ rails db:migrate 
+```
 
 
 
